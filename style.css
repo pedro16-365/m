@@ -1,98 +1,141 @@
 body {
-  font-family: 'Segoe UI', sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #f9f9f9; /* blanco claro */
-  color: #111111; /* negro casi puro */
+  background-color: #fff;
+  font-family: 'Montserrat', Arial, sans-serif;
 }
 
 header {
-  background-color: #c62828; /* rojo fuerte */
+  background-color: #e53935;
   color: white;
-  padding: 1rem;
-  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding-bottom: 0.5em;
 }
 
+.logo-tienda {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.5em;
+}
+.logo-tienda img {
+  height: 48px;
+}
+.logo-tienda h1 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+nav {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(229,57,53,0.08);
+  display: flex;
+  justify-content: center;
+  padding: 0.5em 0;
+  margin-bottom: 0.5em;
+}
 nav a {
-  color: #111111; /* negro */
-  margin: 0 1rem;
+  color: #e53935;
+  margin: 0 1.2rem;
   text-decoration: none;
   font-weight: bold;
+  font-size: 1.1rem;
   transition: color 0.2s;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
 }
-
 nav a:hover {
-  color: #c62828; /* rojo al pasar el mouse */
+  color: #222;
+  border-bottom: 2px solid #e53935;
 }
 
 .bienvenida {
+  background: #fff8e1;
   text-align: center;
-  padding: 2rem;
-  background-color: #fff3f3; /* blanco con toque rosado */
+  padding: 2.5rem 1rem;
+  border-radius: 18px;
+  margin: 2rem auto;
+  max-width: 700px;
+  box-shadow: 0 2px 16px rgba(229,57,53,0.07);
+}
+.bienvenida h2 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 2rem;
+  color: #e53935;
+  margin-bottom: 0.5em;
+}
+.bienvenida p {
+  font-size: 1.2rem;
+  color: #222;
 }
 
 .productos {
-  padding: 2rem;
   display: flex;
-  gap: 2rem;
   flex-wrap: wrap;
+  gap: 2rem;
   justify-content: center;
+  padding: 2rem;
 }
 
 .producto {
   background-color: #fff;
-  border: 2px solid #c62828; /* borde rojo */
-  border-radius: 10px;
-  padding: 1rem;
-  width: 200px;
+  border: 2px solid #e53935;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(229,57,53,0.09);
+  padding: 1.2rem;
+  width: 230px;
   text-align: center;
-  box-shadow: 2px 2px 8px rgba(0,0,0,0.08);
+  transition: box-shadow 0.2s, border 0.2s;
+  position: relative;
 }
-
+.producto:hover {
+  box-shadow: 0 4px 24px rgba(229,57,53,0.18);
+  border: 2px solid #b71c1c;
+}
 .producto img {
   width: 100%;
-  border-radius: 5px;
+  border-radius: 8px;
+  margin-bottom: 0.7em;
+  background: #fff8e1;
+  padding: 0.3em;
 }
-
-.contacto {
-  background-color: #f9f9f9;
-  padding: 2rem;
-  text-align: center;
+.producto h3 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #e53935;
+  font-size: 1.2rem;
+  margin-bottom: 0.3em;
+}
+.producto p {
+  color: #222;
+  font-size: 1rem;
+  margin-bottom: 0.7em;
+}
+.producto button {
+  background-color: #e53935;
+  color: #fff;
+  border: none;
+  padding: 0.7em 1.4em;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  box-shadow: 0 2px 8px rgba(229,57,53,0.08);
+}
+.producto button:hover {
+  background-color: #fff8e1;
+  color: #e53935;
 }
 
 footer {
-  background-color: #c62828; /* rojo fuerte */
+  background-color: #e53935;
   color: white;
   text-align: center;
   padding: 1rem;
-}
-form {
-  margin-top: 1rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-form input, form textarea {
-  width: 90%;
-  max-width: 400px;
-  margin: 0.5rem 0;
-  padding: 0.7rem;
-  border: 1px solid #c62828;
-  border-radius: 8px;
+  margin-top: 2rem;
+  border-radius: 0 0 18px 18px;
   font-size: 1rem;
-}
-
-form button {
-  background-color: #c62828;
-  color: white;
-  border: none;
-  padding: 10px 20px;
-  border-radius: 6px;
-  font-size: 1rem;
-  cursor: pointer;
-}
-
-form button:hover {
-  background-color: #111111;
 }
